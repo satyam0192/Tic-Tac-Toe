@@ -1,0 +1,144 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpU0BeCEVC3KDk42kgEt9XDVvMmu3EcwG-fWsgp6RLnhX1si2qimL99ybm&s=10");
+}
+
+.gameMode {
+    position: absolute;
+    top: 30px;
+    display: flex;
+    gap: 20px;
+    /* background: #000; */
+}
+
+.gameMode button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #0a07b5;
+    background:  #a3a3d0;
+    color: rgb(205, 43, 226);
+}
+
+.gameMode button:hover {
+    transform: scale(1.05);
+    background: #0a07b5;
+}
+
+.gameMode button.selected {
+    transform: scale(1.1);
+    background: #0a07b5;
+}
+
+.container{
+    /* padding:30%; */
+    background: rgb(2, 7, 82);
+    height: 80vh;
+    width: 70vw;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: solid;
+    border-style:hidden;
+    border-radius: 3cqw;
+    
+}
+
+.firstRow{
+    /* background: #fc0101; */
+    height: 25%;
+    width: 45%;
+    display: flex;
+    /* margin-bottom: 3%; */
+    
+    
+
+}
+.first{
+    background: rgb(162, 21, 194);
+    height: 100%;
+    /* width: 33.3333333%; */
+    /* margin-right: 3%; */
+    border-width: 2%;
+    border: solid;
+    border-color: rgb(15, 5, 131);
+    border-radius: 15%;
+}
+.secondRow{
+    /* background: #8701fc; */
+    height: 25%;
+    width: 45%;
+    display: flex;
+    /* margin-bottom: 3%; */
+
+}
+.second{
+    background: rgb(162, 21, 194);
+    height: 100%;
+    /* width: 33.3333333%; */
+    /* margin-right: 3%; */
+    border: solid;
+     border-color: rgb(15, 5, 131);
+    border-radius: 15%;
+}
+.thirdRow{
+    /* background: #01fc1a; */
+    height: 25%;
+    width: 45%;
+    display: flex;
+
+
+}
+.third{
+    background: rgb(162, 21, 194);
+    height: 100%;
+    /* width: 33.3333333%; */
+    /* margin-right: 3%; */
+    border: solid;
+     border-color: rgb(15, 5, 131);
+    border-radius: 15%;
+}
+
+.firstRow,
+.secondRow,
+.thirdRow {
+    gap: 5px;
+    
+}
+.first,
+.second,
+.third {
+    flex: 1;
+    cursor:pointer;
+     font-size: 80px;
+    font-weight: bold;
+    /* color: rgb(88, 1, 251); */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-family :monospace; */
+}
+.X{
+    color: red;
+}
+.O{
+    color: #000000;
+}
